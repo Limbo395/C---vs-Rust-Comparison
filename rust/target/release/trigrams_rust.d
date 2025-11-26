@@ -1,0 +1,1 @@
+/Users/maksimgajduk/Documents/KPI/Newest\ programming\ languages/Practical\ task\ №2/rust/target/release/trigrams_rust: /Users/maksimgajduk/Documents/KPI/Newest\ programming\ languages/Practical\ task\ №2/rust/src/main.rs
